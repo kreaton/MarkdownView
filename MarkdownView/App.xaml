@@ -16,8 +16,8 @@
         <SolidColorBrush x:Key="AppCardBrush" Color="#FFFFFF" />
         <SolidColorBrush x:Key="AppErrorBrush" Color="#C42B1C" />
         <LinearGradientBrush x:Key="AppTitleBarBrush" StartPoint="0,0" EndPoint="1,0">
-            <GradientStop Color="#E11D48" Offset="0" />
-            <GradientStop Color="#A3123A" Offset="1" />
+            <GradientStop Color="#A3123A" Offset="0" />
+            <GradientStop Color="#E11D48" Offset="1" />
         </LinearGradientBrush>
         <SolidColorBrush x:Key="AppTitleTextBrush" Color="#FFFFFF" />
         <SolidColorBrush x:Key="AppTitleHoverBrush" Color="#33FFFFFF" />
